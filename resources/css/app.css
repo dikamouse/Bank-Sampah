@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --color-brand-primary: #059669;
+    --color-brand-primary-dark: #047857;
+    --color-brand-accent: #D97706;
+    --color-surface: #F8FAFC;
+}
+
+.bg-eco-pattern {
+    background-color: #f8fafc;
+    background-image:
+        radial-gradient(circle at 12% 10%, rgba(16, 185, 129, 0.08) 0%, transparent 38%),
+        radial-gradient(circle at 88% 85%, rgba(217, 119, 6, 0.06) 0%, transparent 35%),
+        url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23059669' stroke-opacity='0.06' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 14h8l-1 10a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2l-1-10zm2-3h4'/%3E%3Cpath d='M52 48c.5-3.5 2-6 5.5-7.5 3-1.2 4.5-3 4.5-5-2 0-5 .8-7 3-2 2-3 5-3 9.5z'/%3E%3Ccircle cx='54' cy='18' r='4'/%3E%3Cpath d='M16 54a6 6 0 0 1 8-5.5M26 54a6 6 0 0 1-8 5.5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    body,
+    .bg-eco-pattern {
+        background: #ffffff !important;
+        background-image: none !important;
+    }
+}
